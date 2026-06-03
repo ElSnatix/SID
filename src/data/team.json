@@ -1,0 +1,44 @@
+[
+  {
+    "name": "David Lugo",
+    "role": "CEO Ejecutivo",
+    "image": "/images/team/david.webp",
+    "linkedin": "https://linkedin.com/in/santiago",
+    "instagram": "https://www.instagram.com/dave_lp8?igsh=Nmp2NmdjNmNzd2Nx"
+  },
+  {
+    "name": "Josue Urrego",
+    "role": "Web Master",
+    "image": "/images/team/josue.webp",
+    "linkedin": "https://www.linkedin.com/in/ticonsky/",
+    "instagram": "https://www.instagram.com/josue.pl__?utm_source=qr&igsh=NzU1NjB6YTl1M3oz"
+  },
+  {
+    "name": "Jorge Carvajal",
+    "role": "CO-CEO",
+    "image": "/images/team/jorge.webp",
+    "linkedin": "https://www.linkedin.com/in/jacarvjalf/",
+    "instagram": "https://www.instagram.com/jorgeru.exe?igsh=MWhxbDdmamJhMHI2bw=="
+  },
+  {
+    "name": "Tyako",
+    "role": "TCO",
+    "image": "/images/team/tiako.webp",
+    "linkedin": "https://www.linkedin.com/in/david-santiago-moreno-villamil-8915041a8",
+    "instagram": "https://www.instagram.com/thyago_m46?igsh=MWUzMmV3bG1hajZqbw%3D%3D&utm_source=qr"
+  },
+  {
+    "name": "Milu",
+    "role": "Office Manager",
+    "image": "/images/team/milu.webp",
+    "linkedin": "https://www.linkedin.com/in/luisa-velasco-lopez/",
+    "instagram": "https://instagram.com/milu2662"
+  },
+  {
+    "name": "Mauricio",
+    "role": "Web Designer",
+    "image": "/images/team/mauricio.webp",
+    "linkedin": "https://co.linkedin.com/in/mauricio-tabares-a11b21338",
+    "instagram": "https://www.instagram.com/idkpenta?utm_source=qr&igsh=MW9nN2s0cnA0eWZhNA=="
+  }
+]
